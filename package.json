@@ -1,0 +1,17 @@
+{
+  "name": "kupka",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Гра в слова українською: кожен зі свого телефона, дошка одна на всіх",
+  "scripts": {
+    "build": "node src/dict.js && node src/build.js",
+    "test": "node tests/rules.test.js"
+  },
+  "devDependencies": {
+    "@fontsource/unbounded": "6.0.2",
+    "dictionary-uk": "4.0.0",
+    "fflate": "0.8.4",
+    "peerjs": "1.5.5",
+    "qrcode-generator": "2.0.4"
+  }
+}

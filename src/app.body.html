@@ -1,0 +1,31 @@
+<section id="home" class="scr">
+ <h1 class="hero" aria-label="Купка: гра в слова"></h1><div class="band"></div>
+ <p class="lead">Гра в слова українською для 2–6 людей. У кожного купка літер, дошка одна на всіх.</p>
+ <button id="back" class="go" hidden></button>
+ <label>Твоє імʼя<input id="name" maxlength="14" autocomplete="off" placeholder="Наприклад, Оля"></label>
+ <button id="create" class="go">Створити кімнату</button>
+ <div class="or">або зайди до друзів</div>
+ <form class="join" id="jf"><input id="jc" inputmode="numeric" maxlength="5" placeholder="Код" aria-label="Код кімнати" autocomplete="off"><button>Зайти</button></form>
+ <div class="two"><button id="hr" class="plain">Як грати</button><button id="th" class="plain"></button></div>
+ <p class="mute foot">Словник: dictionary-uk (GPL-3.0). Телефони зʼєднуються через безплатний сервіс PeerJS.</p>
+</section>
+<section id="lobby" class="scr" hidden><div class="band"></div>
+ <div class="card" style="text-align:center"><p class="mute">Код кімнати</p><p id="code"></p><div id="qr"></div></div>
+ <button id="share">Надіслати посилання друзям</button>
+ <ul class="plist" id="lp"></ul>
+ <button id="start" class="go"></button>
+ <p id="lw" class="mute"></p>
+ <p class="note" id="hn">Кімната тримається на твоєму телефоні. Не закривай гру і не блокуй екран, доки граєте.</p>
+ <button id="ll">Вийти</button>
+</section>
+<main id="game" hidden>
+ <div id="top"><div id="pl"></div><button id="menu" aria-label="Меню">☰</button></div>
+ <div id="say" aria-live="polite"></div>
+ <div id="bw"><div id="board"></div></div>
+ <div id="leg" aria-hidden="true"><span><i class="k W2">×2</i><i class="k W3">×3</i> слово</span><span><i class="k L2">×2</i><i class="k L3">×3</i> літера</span></div>
+ <div id="rack"></div>
+ <div id="act"><button id="play" class="go"></button><button id="mix"></button><button id="swap"></button><button id="pass"></button></div>
+</main>
+<section id="end" class="scr" hidden><div class="band"></div><h1 id="et"></h1><p id="eb"></p><ol class="res" id="er"></ol>
+ <button id="again" class="go">Зіграти ще раз</button><p id="ew" class="mute">Чекаємо, доки власник кімнати почне нову партію.</p><button id="see">Подивитися дошку</button><button id="el">Вийти</button></section>
+<dialog id="dlg"></dialog><div id="toast" role="status" hidden></div><div id="net" hidden></div>
