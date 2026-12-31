@@ -3,10 +3,10 @@
 :root{color-scheme:light;--linen:#e8ece9;--card:#fff;--cell:#fafbf8;--line:#c5ceca;--grid:#cdd5d1;--slot:#d5dcd8;--ink:#18202a;--mute:#56616b;--red:#c51a33;--red2:#f5bcc3;--red2t:#8c0f22;--blue:#1c50a8;--blue2:#bcd0f2;--blue2t:#153c80;--ok:#17784a;--newbg:#fff;--lift:0 1px 2px #18202a22;--tile:#ffcf33;--tile2:#d9a400;--tink:#18202a;--disp:Unb,system-ui,sans-serif}
 :root[data-th=dark]{color-scheme:dark;--linen:#131a22;--card:#202b37;--cell:#2a3643;--line:#3a4856;--grid:#131a22;--slot:#1b242e;--ink:#edf1ee;--mute:#a9b6bf;--red:#d02b45;--red2:#63303a;--red2t:#ffc4cb;--blue:#2f6bd0;--blue2:#27436f;--blue2t:#c3d8ff;--ok:#3fbf7f;--newbg:#fff6d6;--lift:0 1px 0 #0006}
 @media(prefers-color-scheme:dark){:root[data-th=auto]{color-scheme:dark;--linen:#131a22;--card:#202b37;--cell:#2a3643;--line:#3a4856;--grid:#131a22;--slot:#1b242e;--ink:#edf1ee;--mute:#a9b6bf;--red:#d02b45;--red2:#63303a;--red2t:#ffc4cb;--blue:#2f6bd0;--blue2:#27436f;--blue2t:#c3d8ff;--ok:#3fbf7f;--newbg:#fff6d6;--lift:0 1px 0 #0006}}
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+*{touch-action:pan-x pan-y;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;height:100%;background:var(--linen);color:var(--ink);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overscroll-behavior:none}
 button,input{font:inherit;color:inherit}
-button{border:0;border-radius:10px;padding:0 16px;min-height:48px;font-weight:600;background:var(--card);box-shadow:inset 0 0 0 1.5px var(--line);cursor:pointer;touch-action:manipulation;transition:transform .08s}
+button{border:0;border-radius:10px;padding:0 16px;min-height:48px;font-weight:600;background:var(--card);box-shadow:inset 0 0 0 1.5px var(--line);cursor:pointer;transition:transform .08s}
 button:active:not(:disabled){transform:translateY(1px)}
 button.plain{background:none;box-shadow:none;color:var(--mute);font-size:15px;padding:0 6px}
 .ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
